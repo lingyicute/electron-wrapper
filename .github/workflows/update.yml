@@ -63,8 +63,8 @@ jobs:
             echo "::notice::Electron 已经是最新版本（v${{ steps.resolve.outputs.exact }}），无需提交。"
             exit 0
           fi
-          git config user.name "${{ github.actor }}"
-          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git config user.name "lingyicute"
+          git config user.email "xlyxinglinyi@gmail.com"
 
           git add package.json package-lock.json
           git commit -m "chore(deps): upgrade electron to v${{ steps.resolve.outputs.exact }} [no ci]"
